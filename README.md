@@ -1,5 +1,7 @@
 # Layer Group Manager
 
+**Set Sew Sequence and Move 1st Selected Above 2nd + Stitch Order are made for [Ink/Stitch](https://inkstitch.org) machine embroidery. The other tools work in any drawing.**
+
 Inkscape extensions for showing, hiding, locking and arranging layers, groups and objects, plus one for embroidery stitch order.
 
 ![Layer Group Manager demo](docs/demo.gif)
