@@ -2,6 +2,8 @@
 
 Inkscape extensions for showing, hiding, locking and arranging layers, groups and objects, plus one for embroidery stitch order.
 
+![Layer Group Manager demo](docs/demo.gif)
+
 | Menu entry | Menu location | Extension ID |
 |---|---|---|
 | **Layer Manager** | General > Layers | `layers_cmd_deck` |
